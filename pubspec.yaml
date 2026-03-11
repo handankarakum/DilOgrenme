@@ -1,0 +1,39 @@
+name: dil_ogrenme
+description: Yapay zeka destekli çok dilli dil öğrenme uygulaması
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Lokal veri saklama (kelimeler, diller)
+  shared_preferences: ^2.2.2
+
+  # Yapay zeka API istekleri
+  http: ^1.2.0
+
+  # Text-to-Speech
+  flutter_tts: ^3.6.2
+
+  # Speech-to-Text (mikrofon ile telaffuz)
+  speech_to_text: ^7.3.0
+
+  # String similarity (quiz puanlama için)
+  string_similarity: ^2.0.0
+
+  # iOS ikonlar
+  cupertino_icons: ^1.0.6
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
